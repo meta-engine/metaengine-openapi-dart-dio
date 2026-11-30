@@ -1,7 +1,7 @@
 name: metaengine_openapi_dart_dio
 description: Generate a Dart Dio client and models from an OpenAPI specification.
-version: 1.0.1
-homepage: https://metaengine.eu
+version: 1.0.2
+homepage: https://www.metaengine.eu/packages/openapi-dart-dio
 repository: https://github.com/meta-engine/metaengine-openapi-dart-dio
 
 environment:

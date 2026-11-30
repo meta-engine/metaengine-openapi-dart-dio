@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.0.2]
+
+- Update the bundled Dart/Dio generator to 1.0.1.
+
 ## [1.0.1]
 
 - Add an Orders example that generates and analyzes a Dio client.

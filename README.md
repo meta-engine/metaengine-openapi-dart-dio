@@ -1,5 +1,19 @@
 # MetaEngine OpenAPI Dart Dio
 
+<!-- metaengine:distribution -->
+[Package guide](https://www.metaengine.eu/packages/openapi-dart-dio) · [pub.dev](https://pub.dev/packages/metaengine_openapi_dart_dio) · [Runner releases](https://github.com/meta-engine/metaengine-openapi-dart-dio/releases) · [NuGet engine](https://www.nuget.org/packages/MetaEngine.Dart.OpenApi.Dio)
+
+## Pinned MetaEngine CLI
+
+For `openapi/dart-dio` on linux-arm64, linux-x64, osx-arm64, osx-x64, win-x64, install the MetaEngine CLI into your project. Commit the npm lockfile with the generator configuration.
+
+```sh
+npm install --save-dev --save-exact @metaengine/cli@0.1.1
+```
+
+Use the repository-local `./node_modules/.bin/metaengine` command.
+<!-- /metaengine:distribution -->
+
 Generate a typed Dart client that uses Dio from an OpenAPI 3.x schema. The generator runs locally on macOS, Linux and Windows, with a self-contained engine runner.
 
 ## Install
