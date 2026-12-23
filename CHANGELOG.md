@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.0.0]
+
+Generated Dart clients decode integer JSON values for double fields, retain nullable list elements and omit absent query parameters. Distinct inline unions with conflicting names now use the owning model name as a prefix.
+
+**Migration** Update imports and type references for renamed unions. For example, an order authorization error may use `OrdersAuthorize400DetailsItemUnion` in place of `DetailsItemUnion`.
+
 ## [1.0.2]
 
 - Update the bundled Dart/Dio generator to 1.0.1.

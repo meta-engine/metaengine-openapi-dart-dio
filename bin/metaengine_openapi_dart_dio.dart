@@ -2,7 +2,7 @@ import 'dart:io';
 
 import 'package:metaengine_openapi_dart_dio/src/cli.dart';
 
-const packageVersion = '1.0.2';
+const packageVersion = '2.0.0';
 const releaseOrigin =
     'https://github.com/meta-engine/metaengine-openapi-dart-dio/releases/download/';
 

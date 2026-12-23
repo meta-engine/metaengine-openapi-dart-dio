@@ -8,7 +8,7 @@
 For `openapi/dart-dio` on linux-arm64, linux-x64, osx-arm64, osx-x64, win-x64, install the MetaEngine CLI into your project. Commit the npm lockfile with the generator configuration.
 
 ```sh
-npm install --save-dev --save-exact @metaengine/cli@0.1.1
+npm install --save-dev --save-exact @metaengine/cli@0.1.3
 ```
 
 Use the repository-local `./node_modules/.bin/metaengine` command.
@@ -60,4 +60,6 @@ Try the generator with the versioned [Orders v1 example](https://www.metaengine.
 
 macOS on Intel and Apple silicon, Linux on x64 and arm64, and Windows on x64. The CLI selects the runner that matches the Dart executable's platform and architecture.
 
-The CLI downloads a self-contained runner built with [MetaEngine.Dart.OpenApi.Dio 1.0.0](https://www.nuget.org/packages/MetaEngine.Dart.OpenApi.Dio/1.0.0).
+The CLI downloads a self-contained runner built with [MetaEngine.Dart.OpenApi.Dio 2.0.0](https://www.nuget.org/packages/MetaEngine.Dart.OpenApi.Dio/2.0.0).
+
+See the [2.0.0 migration notes](CHANGELOG.md) for updated inline union names.
