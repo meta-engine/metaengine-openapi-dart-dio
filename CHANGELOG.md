@@ -1,5 +1,9 @@
 # Changelog
 
+## [2.0.1]
+
+Updates YamlDotNet to 18.1.2 for OpenAPI YAML parsing. See [GHSA-r5w3-c3gf-w53h](https://github.com/advisories/GHSA-r5w3-c3gf-w53h).
+
 ## [2.0.0]
 
 Generated Dart clients decode integer JSON values for double fields, retain nullable list elements and omit absent query parameters. Distinct inline unions with conflicting names now use the owning model name as a prefix.
